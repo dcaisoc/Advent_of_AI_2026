@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "points": {
   "random_bot": 9,
   "starter_greedy": 10
  },
  "scores": {
   "d01": {
-   "random_bot": 0.8,
+   "random_bot": 1.106,
    "starter_greedy": 3.5
   }
  }
